@@ -1,0 +1,28 @@
+# 环境变量与密钥
+.env
+.env.local
+*.key
+secrets/
+
+# 测试音频和大文件
+*.wav
+*.mp3
+*.m4a
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 临时检查点（截图等，按需保留）
+checkpoints/*.png
+checkpoints/*.jpg
+checkpoints/*.mp4

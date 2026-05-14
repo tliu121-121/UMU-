@@ -1,0 +1,36 @@
+{
+  "_说明": "三组测试关键词集，对应不同测试场景。注释字段以 _ 开头便于人眼识别。",
+
+  "set_a_10_basic": {
+    "_用途": "Day 1 工作流跑通验证 + 主 demo",
+    "_配套音频": "test_audio_cn_en_5min.wav",
+    "_预期": "约一半关键词命中（验证双轨判定均能工作）",
+    "keywords": [
+      "AI", "人工智能", "客户", "ROI", "便宜",
+      "高效", "营销", "customer", "解决方案", "安全"
+    ]
+  },
+
+  "set_b_cross_lang": {
+    "_用途": "Day 3 多语言对比测试",
+    "_配套音频": "test_audio_en_3min.wav（纯英文）",
+    "_预期": "中文关键词精准触达均不命中，但语义提及通过跨语言桥梁命中",
+    "keywords": [
+      "AI", "客户", "efficiency", "ROI", "便宜",
+      "solution", "数据安全", "multilingual", "成本", "private deployment"
+    ]
+  },
+
+  "set_c_pressure_sample": {
+    "_用途": "压力测试样例（如 03_gen_keywords_100.py 失败，可手动用这 30 个先跑）",
+    "_说明": "正式压测用 assets/keywords_100.json（由 03 脚本生成）",
+    "keywords": [
+      "AI", "人工智能", "大模型", "机器学习", "深度学习",
+      "ROI", "降本增效", "客户满意度", "转化率", "客单价",
+      "SaaS", "CRM", "私有部署", "数据安全", "合规",
+      "试用", "续约", "年付", "月付", "免费试用",
+      "大客户", "中小企业", "跨境", "出海", "本土化",
+      "customer", "solution", "platform", "efficiency", "scalability"
+    ]
+  }
+}
